@@ -108,7 +108,8 @@ streamlit run app.py
 
 ## 📸 Screenshots
 
-*(Add screenshots of the dashboard here after deployment.)*
+![home page](<img width="1917" height="1078" alt="Screenshot 2026-07-11 175131" src="https://github.com/user-attachments/assets/f7d0e545-fb70-44ea-a2c6-e288f82f204b" />
+
 
 ---
 
